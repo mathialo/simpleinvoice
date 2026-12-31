@@ -1,7 +1,7 @@
 \setinvoicetitle{title}
 \setinvoicenumber{number}
-\setrevievername{reciever's name}
-\setrevieveraddress{reciever's address}
+\setreceivername{reciever's name}
+\setreceiveraddress{reciever's address}
 \setname{your name}
 \setaddress{your address (multiline)}{your address (single line)}
 \setphonenumber{your phone number}
